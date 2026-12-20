@@ -19,8 +19,4 @@ LUMENEC propose des solutions électriques premium pour :
 - [Framer Motion](https://www.framer.com/motion/) — Animations
 - [TypeScript](https://www.typescriptlang.org/) — Typage
 
-## 🚀 Déploiement
 
-Ce site est automatiquement déployé sur **GitHub Pages** via GitHub Actions.
-
-🌐 **Site en ligne :** https://sa04sa.github.io/lumenecw9/
